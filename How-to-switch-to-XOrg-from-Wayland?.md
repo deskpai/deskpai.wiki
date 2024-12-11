@@ -12,4 +12,4 @@ Another way is to edit `/etc/gdm3/custom.conf`.
 
 ![Screenshot from 2024-12-11 14-18-26](https://github.com/user-attachments/assets/ef6400cc-cba8-4f3a-99cf-5e1cd384acba)
 
-Comment out the line `WaylandEnable=true` and reboot.
+Comment out the line `WaylandEnable=true` and reboot.(Note: You need to have sudo or root permission to edit the file.)
