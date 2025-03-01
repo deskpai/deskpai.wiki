@@ -1,5 +1,3 @@
-# Deskpai Wiki
-
 ![](img/logo.png)
 
 ## QA
