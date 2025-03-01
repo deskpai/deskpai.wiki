@@ -2,5 +2,5 @@
 
 ## QA
 
-#### [How to switch to XOrg from Wayland?](How-to-switch-to-XOrg-from-Wayland%3F)
+#### 📌 [How to switch to XOrg from Wayland?](How-to-switch-to-XOrg-from-Wayland%3F)
 
